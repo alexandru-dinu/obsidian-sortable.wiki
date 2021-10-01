@@ -1,1 +1,5 @@
 Welcome to the obsidian-sortable wiki!
+
+## References
+- https://meta.wikimedia.org/wiki/Help:Sorting
+https://en.wikipedia.org/wiki/Help:Sorting#Example
