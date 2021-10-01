@@ -1,6 +1,7 @@
 Welcome to the obsidian-sortable wiki!
 
 ## References
+- [Wiki-like table sorting for electron-based app](https://stackoverflow.com/q/67097117)
 - https://en.wikipedia.org/wiki/ISO_8601
 - https://meta.wikimedia.org/wiki/Help:Sorting
 - https://en.wikipedia.org/wiki/Help:Sorting#Example
